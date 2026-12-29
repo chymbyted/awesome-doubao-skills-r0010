@@ -3,8 +3,8 @@ Third-party skill listings
 
 ## internal-comms
 
-内部沟通写作技能：内置 3P 更新、公司通讯、FAQ、一般公告四套写作模板与说明，按固定格式产出可直接转发的内部沟通稿。
+Internal communications writing guidelines: company newsletters, 3P updates, FAQ answers, and general comms templates.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0010-p13)
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p24)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0010-p13/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p24/releases/latest/download/skill.zip)
