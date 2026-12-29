@@ -8,3 +8,11 @@ Internal communications writing guidelines: company newsletters, 3P updates, FAQ
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p24)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p24/releases/latest/download/skill.zip)
+
+## xlsx
+
+Create, edit and analyze Excel workbooks (.xlsx/.csv/.tsv) with openpyxl and pandas, including formula recalculation and report-ready formatting.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p50)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p50/releases/latest/download/skill.zip)
