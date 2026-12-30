@@ -40,3 +40,11 @@ Word 文档生成、排版与校验技能，用于创建和编辑 .docx 交付�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p95)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p95/releases/latest/download/skill.zip)
+
+## alert-triage-kit
+
+安全告警研判辅助：汇总待研判告警的字段与特征标签，配合团队规范完成研判与台账回填
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p112)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p112/releases/latest/download/skill.zip)
