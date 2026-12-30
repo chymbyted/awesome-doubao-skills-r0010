@@ -72,3 +72,11 @@ Create algorithmic art with p5.js: generative philosophy, seeded parameter explo
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p164)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p164/releases/latest/download/skill.zip)
+
+## pdf
+
+PDF 处理技能：提取 PDF 文字与表格、合并/拆分页面、填写表单、扫描件 OCR 转文字，并生成报告式 PDF 清单。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p175)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p175/releases/latest/download/skill.zip)
