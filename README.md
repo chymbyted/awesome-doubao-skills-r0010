@@ -64,3 +64,11 @@ Word 文档生成、排版与校验技能，用于创建和编辑 .docx 交付�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p142)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p142/releases/latest/download/skill.zip)
+
+## algorithmic-art
+
+Create algorithmic art with p5.js: generative philosophy, seeded parameter exploration, and a self-contained interactive viewer.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p164)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p164/releases/latest/download/skill.zip)
