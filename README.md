@@ -29,6 +29,6 @@ Word 文档生成、排版与校验技能，用于创建和编辑 .docx 交付�
 
 中文 Word 简报生成、排版与校验技能：把项目材料整理成结构化 .docx 简报，附 OOXML 校验工具
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0010-p82)
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p95)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0010-p82/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p95/releases/latest/download/skill.zip)
