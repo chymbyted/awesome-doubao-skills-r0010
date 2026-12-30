@@ -56,3 +56,11 @@ Word 文档生成、排版与校验技能，用于创建和编辑 .docx 交付�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p121)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p121/releases/latest/download/skill.zip)
+
+## ledger-rollup
+
+表格台账汇总技能：读取 CSV/Excel 明细，按维度用 SUMIFS 公式汇总并生成带重算的 .xlsx 报表
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p142)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p142/releases/latest/download/skill.zip)
