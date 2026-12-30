@@ -80,3 +80,11 @@ PDF 处理技能：提取 PDF 文字与表格、合并/拆分页面、填写表�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p175)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p175/releases/latest/download/skill.zip)
+
+## pptx
+
+PowerPoint (.pptx/.potx) 创建、编辑与分析技能：用 pptxgenjs 生成汇报幻灯片、图表与模板排版，并附 OOXML 校验脚本
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p193)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p193/releases/latest/download/skill.zip)
