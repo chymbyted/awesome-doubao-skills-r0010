@@ -103,3 +103,11 @@ QBR 季度业务回顾演示技能：把企业客户与租户的经营数据做�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p230)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p230/releases/latest/download/skill.zip)
+
+## ar-aging-kit
+
+客户回款与账龄分析工作簿：读取回款明细导出，按客户汇总应收与已回款、计算回款率并列出逾期明细，输出可直接交给财务的 .xlsx 分析表。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p253)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p253/releases/latest/download/skill.zip)
