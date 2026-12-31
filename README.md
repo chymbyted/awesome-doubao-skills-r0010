@@ -134,3 +134,11 @@ QBR 业务回顾演示技能 v3（最新版，2026Q4）：把企业租户季度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p280)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p280/releases/latest/download/skill.zip)
+
+## timesheet-rollup
+
+月度工时汇总：把月度工时明细 CSV 按成员与项目汇总成可直接交财务的 .xlsx 报表（表头冻结、金额千分位、合计校验）
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p296)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p296/releases/latest/download/skill.zip)
