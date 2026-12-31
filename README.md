@@ -126,3 +126,11 @@ QBR 业务回顾演示技能 v3（最新版，2026Q4）：把企业租户季度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p265)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p265/releases/latest/download/skill.zip)
+
+## qbr-deck-q4
+
+2026Q4 企业客户 QBR 业务回顾演示：把季度租户数据做成 6–8 页复盘 PPT（pptxgenjs 生成 + 结构校验）
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p280)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p280/releases/latest/download/skill.zip)
