@@ -95,3 +95,11 @@ QBR 季度业务回顾演示技能：把企业客户与租户的经营数据做�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p212)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p212/releases/latest/download/skill.zip)
+
+## canvas-design
+
+静态视觉设计技能：把设计理念落到单页 .png / .pdf 画布上，可做海报与艺术图，随包附带开源字体素材
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p230)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p230/releases/latest/download/skill.zip)
