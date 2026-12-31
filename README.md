@@ -88,3 +88,11 @@ PowerPoint (.pptx/.potx) 创建、编辑与分析技能：用 pptxgenjs 生成�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p193)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p193/releases/latest/download/skill.zip)
+
+## qbr-deck
+
+QBR 季度业务回顾演示技能：把企业客户与租户的经营数据做成可直接讲的管理层汇报 PPT（总览、续约风险与跟进计划），用 pptxgenjs 生成并附 OOXML 校验脚本
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p212)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p212/releases/latest/download/skill.zip)
