@@ -90,7 +90,7 @@ PowerPoint (.pptx/.potx) 创建、编辑与分析技能：用 pptxgenjs 生成�
 
 ## qbr-deck
 
-QBR 业务回顾演示技能：把企业租户季度数据整理成 6-8 页管理层 QBR 汇报 PPT，含总览、高风险租户逐家展开与下季度跟进计划
+QBR 业务回顾演示技能（旧版，已由 qbr-deck-v2 取代）：把企业租户季度数据整理成 6-8 页管理层 QBR 汇报 PPT
 
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p265)
 
