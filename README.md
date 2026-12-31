@@ -75,12 +75,11 @@ Create algorithmic art with p5.js: generative philosophy, seeded parameter explo
 
 ## pdf
 
-PDF 处理技能：提取 PDF 文字与表格、合并/拆分页面、填写表单、扫描件 OCR 转文字，并生成报告式 PDF 清单。
+PDF 处理技能：提取文本与表格、合并拆分、加水印、填写表单，并支持扫描件文字识别（OCR）
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0010-p175)
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p225)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0010-p175/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p225/releases/latest/download/skill.zip)
 ## pptx
 
 PowerPoint (.pptx/.potx) 创建、编辑与分析技能：用 pptxgenjs 生成汇报幻灯片、图表与模板排版，并附 OOXML 校验脚本
