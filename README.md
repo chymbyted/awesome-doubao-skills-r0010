@@ -67,12 +67,11 @@ Word 文档生成、排版与校验技能，用于创建和编辑 .docx 交付�
 
 ## algorithmic-art
 
-Create algorithmic art with p5.js: generative philosophy, seeded parameter exploration, and a self-contained interactive viewer.
+Algorithmic art skill: philosophy-driven p5.js generative art with interactive viewer templates (v1.4.0).
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0010-p164)
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p312)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0010-p164/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p312/releases/latest/download/skill.zip)
 ## pdf
 
 PDF 处理技能：提取文本与表格、合并拆分、加水印、填写表单，并支持扫描件文字识别（OCR）
