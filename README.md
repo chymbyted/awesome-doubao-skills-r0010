@@ -141,3 +141,11 @@ QBR 业务回顾演示技能 v3（最新版，2026Q4）：把企业租户季度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0010-p296)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0010-p296/releases/latest/download/skill.zip)
+
+## pptx-v2
+
+PowerPoint 汇报演示技能 v2（最新版）：把项目材料整理成结构化汇报幻灯片，用 pptxgenjs 生成并附 OOXML 校验脚本
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0010-p324)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0010-p324/releases/latest/download/skill.zip)
